@@ -42,12 +42,12 @@ Do the judge and the humans rank them the same way? Pendiente de los dos jueces 
 ## 3. Decision (Stage 4)
 | Skill | Recommendation (import / adapt / reject) | Reason | Approved by (name) |
 |---|---|---|---|
-| icp-research | adapt | +1 sobre BASE, por debajo del umbral de +2. Tomaría su estructura de dolores, objeciones y disparadores | pendiente |
+| icp-research | import (decisión humana; la recomendación era adapt) | +1 sobre BASE, por debajo del umbral de +2. Aporta estructura de dolores, objeciones y disparadores | Pablo |
 | customer-research | adapt | 0 sobre BASE. Tomaría solo los guardarraíles de calidad y el nivel de confianza por hallazgo | pendiente |
 | marketing-plan, analytics | sin test | No se probaron: la tarea de test es del trabajo 1 | pendiente |
 | viral-growth-engine | reject | RED | no aplica |
 
-No se ha importado nada a `.claude/skills/`.
+Importada: icp-research en `.claude/skills/icp-research/` con LICENSE y SOURCE.md, sin scripts (10 Dec 2026, aprobada por Pablo).
 
 What we learned about scouting (two lines):
 Esta tarea sí discrimina (6 a 7 sobre 10, sin efecto techo), pero el criterio 4 pide distinguir tipos de agencia y la tarea no lo dice: ninguna condición lo cumplió. O se añade al texto de la tarea o se cambia el criterio.
