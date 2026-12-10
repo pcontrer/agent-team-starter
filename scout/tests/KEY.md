@@ -1,4 +1,4 @@
 # KEY (do not open before scoring)
-X = BASE
+X = S2
 Y = S1
-Z = S2
+Z = BASE

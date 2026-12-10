@@ -23,13 +23,13 @@ Shortlist: S1 = customer-research (9), S2 = icp-research (8).
 Por qué: hay tres empatados a 9 con la misma evidencia. Me salto la regla estricta del scorecard y elijo los dos de investigación porque la tarea de test es del trabajo 1; marketing-plan y analytics no se pueden juzgar con esa tarea. Si el grupo prefiere aplicar la regla al pie de la letra, el test habría que repetirlo con otra tarea.
 
 ## 2. Test (Stage 3)
-Task: briefs/TEST-TASK.md, same text for all. Model: sonnet, una ejecución por condición, sin acceso a internet para ninguna (por igualdad). Juez: subagente blind-judge.
+Task: briefs/TEST-TASK.md, same text for all. Jueces humanos: puntuad X, Y y Z en `scout/tests/blind/` ANTES de leer esta sección (las letras se volvieron a barajar el 10 dic tras detectar que el primer orden no era aleatorio). Model: sonnet, una ejecución por condición, sin acceso a internet para ninguna (por igualdad). Juez: subagente blind-judge.
 
 | Condition | Judge score /10 | Human score /10 (who) | Gap over BASE (judge) |
 |---|---|---|---|
-| BASE | 6 (X) | pendiente | 0 |
-| S1 | 6 (Y) | pendiente | 0 |
-| S2 | 7 (Z) | pendiente | +1 |
+| BASE | 6 | pendiente | 0 |
+| S1 | 6 | pendiente | 0 |
+| S2 | 7 | pendiente | +1 |
 
 Detalle del juez:
 - Las tres salidas dan los mismos tres insights (rapidez, informe reutilizable, cercanía con quien decide). Todas sacan 1 en el criterio 1 por genéricos.
