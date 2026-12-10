@@ -1,11 +1,11 @@
-# CAMPAIGN-BRIEF.md · the real campaign your agent team will design
+# CAMPAIGN-BRIEF.md · IdeasActionLab
 
-Fill this after `brand/BRAND.md`. It can copy from it: the point is to state the job the team must do in this run.
+- Run name: launch-v1
+- What the team must deliver: a digital campaign plan for IdeasActionLab in Europe with: campaign idea and key message, audience and insight, channel plan with budget split, content or creative concepts per channel, a 4-week calendar for January, KPIs with formulas and targets, and the main risks.
+- Objective and audience: leads. Al menos 10 nuevos leads de agencias de publicidad y comunicación.
+- Budget: 3.000 euros
+- Mandatories: usar el claim de ideasactionlab.com: "Investigación de mercados ágil con precisión metodológica y resultados accionables" (home de la web, consultada el 10 dic 2026).
+- Must avoid: parecer uno más. Hay que destacar la eficiencia, la agilidad y la capacidad para alinearse con las decisiones que el cliente tiene que tomar.
+- Deadline for the human gate: end of class today. La aprobación de la campaña final es HITL.
 
-- Run name (short, no spaces, for example `launch-v1`): TODO
-- What the team must deliver: a digital campaign plan for <brand> in <market> with: campaign idea and key message, audience and insight, channel plan with budget split, content or creative concepts per channel, a 6-week calendar, KPIs with formulas and targets, and the main risks.
-- Objective and audience: TODO (copy or refine from BRAND.md)
-- Budget: TODO
-- Mandatories: TODO (things that must appear)
-- Must avoid: TODO
-- Deadline for the human gate: end of class today
+Prepared with Claude (Anthropic) agents; reviewed by Pablo.

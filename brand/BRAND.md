@@ -4,16 +4,16 @@ Think first, type second. Write this file as a group, from what you already know
 
 ## 1. The brand
 - Brand and company: IdeasActionLab, investigación de mercados
-- Market (country or region) for this campaign: TODO
-- Category and main competitors (2 or 3): investigación de mercados. Competidores: Ipsos, Synovate y Kantar
-- Public sources you will rely on (website, annual report, press, social profiles), with links: web, https://www.ideasactionlab.com. Resto: TODO
+- Market (country or region) for this campaign: Europa
+- Category and main competitors (2 or 3): investigación de mercados. Competidores: Ipsos, GfK y Kantar
+- Public sources you will rely on (website, annual report, press, social profiles), with links: web, https://www.ideasactionlab.com (claim de la home, consultado el 10 dic 2026: "Investigación de mercados ágil con precisión metodológica y resultados accionables"). Resto: TODO
 
 ## 2. The campaign question (from your capstone)
 - The business problem in one sentence: captar más agencias de publicidad y comunicación como clientes
 - The campaign objective (awareness, consideration, leads, sales, retention): leads. Al menos 10 nuevos leads
 - Target audience in one or two lines: agencias de publicidad y comunicación
 - Budget range (real if you have it, otherwise write the range and "(illustrative)"): 3.000 euros
-- Timing (launch window, seasonality): ejecución en enero
+- Timing (launch window, seasonality): ejecución en enero, 4 semanas
 
 ## 3. Non-negotiables
 - Voice in three adjectives, and one thing the brand would never say: agilidad, rigor, practicidad. Ofrecemos informes completos, detallados y en formatos fáciles para que el usuario tome decisiones. Lo que la marca nunca diría: TODO
